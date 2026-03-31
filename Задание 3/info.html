@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Информация об оплате и доставке в книжном магазине">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оплата и доставка – Книжный мир</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"> Книжный мир</div>
+        <nav>
+            <a href="product.html">Главная</a>
+            <a href="product.html">Каталог</a>
+            <a href="product.html">О нас</a>
+            <a href="product.html">Контакты</a>
+            <a href="info.html" >Доставка и оплата</a>
+            <a href="product.html">Корзина</a>
+        </nav>
+        <div class="search-form">
+            <form action="#">
+                <input type="text" placeholder="Поиск книг...">
+                <button type="submit">Найти</button>
+            </form>
+        </div>
+    </header>
+
+    <main>
+        <section class="payment-section">
+            <h2> Способы оплаты</h2>
+            <div class="payment-methods">
+                <div class="payment-method card-method">
+                    <div class="payment-icon">
+                        <img src="img/1.png" alt="">
+                    </div>
+                    <h3>Банковские карты</h3>
+                    <p>Visa, Mastercard, Мир.</p>
+                </div>
+                <div class="payment-method paypal-method">
+                    <div class="payment-icon">
+                        <img src="img/2.png" alt="">
+                    </div>
+                    <h3>PayPal</h3>
+                    <p>Международная система. Оплата в рублях или валюте счёта.</p>
+                </div>
+                <div class="payment-method ewallet-method">
+                    <div class="payment-icon">
+                        <img src="img/3.png" alt ="" >
+                    </div>
+                    <h3>Электронные кошельки</h3>
+                    <p>ЮMoney, QIWI, WebMoney. Мгновенное подтверждение платежа.</p>
+                </div>
+                <div class="payment-method cash-method">
+                    <div class="payment-icon">
+                        <img src="img/4.png" alt="">
+                    </div>
+                    <h3>Наличными при получении</h3>
+                    <p>Для заказов с доставкой курьером или самовывозом.</p>
+                </div>
+            </div>
+        </section>
+        <section class="delivery-section">
+            <h2> Стоимость доставки</h2>
+            <table class="delivery-table">
+                <thead> 
+                    <tr>
+                        <th>Регион / Способ доставки</th>
+                        <th>Срок доставки</th>
+                        <th>Стоимость</th>
+                    </tr>
+                </thead>
+                <tbody> 
+                    <tr>
+                        <td>Москва (в пределах МКАД) – курьер</td>
+                        <td>1–2 дня</td>
+                        <td>250 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Московская область – курьер</td>
+                        <td>2–3 дня</td>
+                        <td>350 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Санкт-Петербург – курьер</td>
+                        <td>1–2 дня</td>
+                        <td>300 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Другие города России – Почта России</td>
+                        <td>5–14 дней</td>
+                        <td>от 200 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Другие города России – СДЭК</td>
+                        <td>3–7 дней</td>
+                        <td>от 350 ₽</td>
+                    </tr>
+                    <tr>
+                        <td>Самовывоз (из магазина)</td>
+                        <td>1 день (после оформления)</td>
+                        <td>Бесплатно</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Книжный мир. Все права защищены.</p>
+        <p>Телефон: +7 (777) 777-77-77 | Email: info@knigi.ru</p>
+        <div class="social-links">
+            <a href="#">VK</a> | <a href="#">Telegram</a>
+        </div>
+    </footer>
+</body>
+</html>
